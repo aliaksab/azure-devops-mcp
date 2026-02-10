@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "azure-devops-mcp": {
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "/Users/alex_b/CSharpProjects/MCP/azure-devops/azure-devops.csproj"
+      ],
+      "env": {
+        "AZDO_ORG": "${env:AZDO_ORG}",
+        "AZDO_PAT": "${env:AZDO_PAT}",
+        "AZDO_ENABLE_WRITE_TOOLS": "${env:AZDO_ENABLE_WRITE_TOOLS}",
+        "AZDO_WRITE_PROJECT_ALLOWLIST": "${env:AZDO_WRITE_PROJECT_ALLOWLIST}"
+      }
+    }
+  }
+}
